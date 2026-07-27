@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://driveway-installation-miami.github.io/sitemap.xml
